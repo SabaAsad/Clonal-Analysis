@@ -1,0 +1,24 @@
+# Data and outputs (large files)
+data/
+outputs/
+*.h5ad
+*.h5
+*.loom
+*.mtx
+*.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env

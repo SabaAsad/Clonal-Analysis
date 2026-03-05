@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bcell-dandelion-pipeline"
+version = "0.1.0"
+description = "B-cell clonal analysis pipeline using Dandelion"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scanpy",
+  "anndata",
+  "scipy",
+  "matplotlib",
+  "seaborn",
+  "dandelion",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
